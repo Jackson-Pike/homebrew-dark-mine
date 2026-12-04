@@ -1,6 +1,6 @@
 cask "dark-mine" do
-  version "0.2.0"
-  sha256 "20b67344bf43dda4953c1f28e07550d8c78222bf7f50bad396a847c28b3f2368"
+  version "1.0.0"
+  sha256 "bc449228e140cdbe525904dce04d7315232fec73519eeb16e74d9f881bfb573f"
 
   url "https://github.com/Jackson-Pike/homebrew-dark-mine/releases/download/v#{version}/DarkMine-Mac.zip"
   name "Dark Mine"
